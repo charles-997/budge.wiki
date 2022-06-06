@@ -17,4 +17,14 @@ It is recommended to run this import process with a fresh install of BudgE.
 
 ## Run the script
 1. Within the container's cli, navigate to `cd /app/budge/ynab` and then run the script using `node import.js`
-2. 
+2. Answer prompts:
+   1. `prompt: Budg-E URL (ex: https://budg-e.mydomain.com):` (This must include the port, even if the port is 80 or 443)
+   2. `prompt: Budg-E email:` 
+   3. `prompt: Budg-E password:`
+   4. `prompt: Budget CSV Location:`
+   5. `prompt: Register CSV Location:`
+3. The script will now run through your accounts giving you the ability to exclude any from import.  Each account should be catagorized as follows:
+   1. `0` = bank/normal (Default)
+   2. `1` = Credit card account
+   3. `2` = tracking account
+4. `Updating categories` - 
