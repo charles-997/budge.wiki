@@ -15,6 +15,7 @@ It is recommended to run this import process with a fresh install of BudgE.
 ## Copy the ZIP into the container
 (Add some notes regarding `scp` for client to server copy. Paste to a path accessible from "inside" the container.)
 (Need to unzip as the script uses the two .CSV files as input files.)
+1. direct the user to copy/paste them into the default location. (`app/budge/ynab/budget.csv`)
 
 ## Run the YNAB Import script
 1. Within the container's cli, navigate to `cd /app/budge/ynab` and then run the script using `node import.js`
@@ -31,4 +32,5 @@ It is recommended to run this import process with a fresh install of BudgE.
       2. `1` = Credit card account
       3. `2` = Tracking account
    3. The script will prompt the user to "run transfers for the account."
-
+      1. NOTE: The script currently does not detect and link duplicates, thus importing transfers between accounts will create duplicate transactions which will require manual clean up to ensure accounts reconcile to the respective bank statements accurately.
+      2. Duplicate detection is on the roadmap for the future.
